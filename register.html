@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Register - DeVTools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="auth-card">
+        <h2>DeVTools</h2>
+        <p>Create a new account</p>
+
+        <form onsubmit="register(event)">
+            <input id="email" placeholder="Email" required>
+            <input id="username" placeholder="Username" required>
+            <input id="password" type="password" placeholder="Password" required>
+            <button>Register Now</button>
+        </form>
+
+        <div class="link">
+            Already have an account?<a href="index.html">Login</a>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login - DeVTools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="auth-card">
+        <h2>DeVTools</h2>
+        <p>Log in to your account</p>
+
+        <form onsubmit="login(event)">
+            <input id="email" placeholder="Email" required>
+            <input id="password" type="password" placeholder="Password" required>
+            <button>Login</button>
+        </form>
+
+        <div class="link">
+            Don't have an account yet? <a href="register.html">Register Now</a>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+
+</html>
